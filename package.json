@@ -1,0 +1,11 @@
+{
+  "dependencies": {
+    "react-icons": "^5.0.1"
+  },
+  "scripts": {
+    "dev": "live-server"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
